@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alves techh. — Software Engineering, Automation & Developer Education</title>
+<meta name="description" content="Alves techh. designs, builds and automates production-grade software for ambitious companies, and trains the next generation of developers through hands-on mentorship.">
+<meta name="keywords" content="Alves techh., software development, automation, programming education, developer mentorship, Brazil software company">
+<meta name="author" content="Alves techh. Ltda.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alves techh. — Software Engineering, Automation & Developer Education">
+<meta property="og:description" content="We design, build and automate production-grade software — and train the developers who will run tomorrow's systems.">
+<meta property="og:site_name" content="Alves techh.">
+<meta property="og:url" content="https://alvestechh.online/">
+<meta property="og:locale" content="en_US">
+
+<link rel="canonical" href="https://alvestechh.online/">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Alves techh. — Software Engineering, Automation & Developer Education">
+<meta name="twitter:description" content="We design, build and automate production-grade software — and train the developers who will run tomorrow's systems.">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0b0d'/%3E%3Cpath d='M20 44 L32 18 L44 44 M25 35 H39' stroke='%232563eb' stroke-width='4.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Alves techh.",
+  "legalName": "Alves techh. Ltda.",
+  "url": "https://alvestechh.online",
+  "taxID": "68.010.824/0001-86",
+  "description": "Software engineering, automation and developer education company based in Brazil.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "BR"
+  },
+  "areaServed": "Worldwide",
+  "knowsAbout": ["Software Development", "Automation", "Programming Education", "Systems Architecture"]
+}
+</script>
+
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="container">
+    <a href="#top" class="brand" aria-label="Alves techh. home">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#2563eb"/>
+        <path d="M9 22 L16 10 L23 22 M12 17.5 H20" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Alves techh.
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#technologies">Technologies</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary">
+        Start a Project
+        <svg class="btn-arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4M11 3V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <canvas id="node-canvas" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="hero-layout">
+      <div data-reveal="up">
+        <span class="eyebrow">Software · Automation · Education</span>
+        <h1 class="hero-title">We turn ambitious ideas into <span class="hl">production-ready</span> software.</h1>
+        <p class="hero-sub">Alves techh. designs, builds and automates the systems that let companies scale — and trains the developers who will run them. One team, from first commit to long-term ownership.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            Start Your Project
+            <svg class="btn-arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4M11 3V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#services" class="btn btn-ghost">Explore Services</a>
+        </div>
+        <div class="hero-trust">
+          <span>BUILT FOR SCALE</span>
+          <span>SENIOR ENGINEERS ONLY</span>
+          <span>DOCUMENTATION-FIRST</span>
+        </div>
+      </div>
+
+      <div data-reveal="right">
+        <div class="terminal" role="img" aria-label="Terminal window showing an automated deployment sequence">
+          <div class="terminal-bar">
+            <span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span>
+            <span class="terminal-title">alves-techh — deploy.sh</span>
+          </div>
+          <div class="terminal-body" id="terminalBody"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ STATS ============ -->
+<section class="stats" aria-label="Company statistics">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat" data-reveal="up">
+        <div class="stat-num"><span class="counter" data-target="80">0</span><span class="suffix">+</span></div>
+        <div class="stat-label">PROJECTS SHIPPED</div>
+      </div>
+      <div class="stat" data-reveal="up">
+        <div class="stat-num"><span class="counter" data-target="30">0</span><span class="suffix">+</span></div>
+        <div class="stat-label">LONG-TERM PARTNERS</div>
+      </div>
+      <div class="stat" data-reveal="up">
+        <div class="stat-num"><span class="counter" data-target="3500">0</span><span class="suffix">+</span></div>
+        <div class="stat-label">DEVELOPERS TRAINED</div>
+      </div>
+      <div class="stat" data-reveal="up">
+        <div class="stat-num"><span class="counter" data-target="99" data-decimal="9">0</span><span class="suffix">%</span></div>
+        <div class="stat-label">AVERAGE SYSTEM UPTIME</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" aria-labelledby="about-heading">
+  <div class="container">
+    <div class="about-layout">
+      <div data-reveal="left">
+        <span class="eyebrow">About Alves techh.</span>
+        <h2 id="about-heading" style="font-size:clamp(28px,3.4vw,40px); line-height:1.15; margin-bottom:22px;">Engineering discipline, built into every line we ship.</h2>
+        <div class="about-copy">
+          <p>Alves techh. Ltda. is a Brazilian software engineering company working at the intersection of custom development, automation and technical education. We exist because too much software is shipped fast and maintained badly — we do the opposite.</p>
+          <p>Every engagement is led by senior engineers who write the code, document the decisions, and stay accountable after launch. In parallel, our education arm trains developers and teams to work at that same standard, through mentorship instead of pre-recorded theory.</p>
+        </div>
+      </div>
+      <div class="about-cards">
+        <div class="about-card" data-reveal="up">
+          <span class="tag">// mission</span>
+          <h4>Build systems people can trust</h4>
+          <p>To deliver software and automation that companies can depend on for years, not quarters — and to make the craft of building it teachable.</p>
+        </div>
+        <div class="about-card" data-reveal="up">
+          <span class="tag">// vision</span>
+          <h4>A studio that outlasts trends</h4>
+          <p>To become the technical partner Latin American companies call first, and the place developers point to when asked where they learned to build for real.</p>
+        </div>
+        <div class="about-card" data-reveal="up">
+          <span class="tag">// approach</span>
+          <h4>Senior-led, documentation-first</h4>
+          <p>No hand-offs to junior teams, no undocumented magic. What we build, you can maintain, extend and understand without us in the room.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="eyebrow">What We Do</span>
+      <h2 id="services-heading">Six disciplines. One accountable team.</h2>
+      <p>From a first prototype to the automation running quietly in the background, every service below is delivered by the same senior engineers — no outsourcing, no dilution.</p>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4L2 12L8 20"/><path d="M16 4L22 12L16 20"/></svg></div>
+        <h3>Custom Software Development</h3>
+        <p>Web platforms, internal tools and products built from spec to production, with clean architecture designed to be extended, not rewritten.</p>
+      </div>
+
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v2.4M12 18.6V21M21 12h-2.4M5.4 12H3M18 6l-1.7 1.7M7.7 16.3L6 18M18 18l-1.7-1.7M7.7 7.7L6 6"/></svg></div>
+        <h3>Process Automation</h3>
+        <p>We remove repetitive manual work from finance, operations and support with dependable pipelines and integrations that run unattended.</p>
+      </div>
+
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V6.2C4 5 5 4.2 6.2 4.4L20 6.5V18.8L6.2 20.6C5 20.8 4 20 4 19.5Z"/><path d="M8 9h8M8 13h5"/></svg></div>
+        <h3>Technical Mentorship &amp; Training</h3>
+        <p>Structured, one-on-one and cohort-based programs that take developers from fundamentals to production-grade engineering habits.</p>
+      </div>
+
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="7" rx="1.2"/><rect x="14" y="4" width="7" height="7" rx="1.2"/><rect x="3" y="15" width="7" height="7" rx="1.2"/><path d="M17.5 11v3M14 15.5h7"/></svg></div>
+        <h3>Systems Architecture &amp; Consulting</h3>
+        <p>Independent technical review of your stack, infrastructure and roadmap — with a clear, prioritized plan before a single line changes.</p>
+      </div>
+
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>Web &amp; Product Engineering</h3>
+        <p>End-to-end product builds for startups and internal teams — design handoff, frontend, backend and the infrastructure underneath it.</p>
+      </div>
+
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 7.9-8 9-4.5-1.1-8-4-8-9V7l8-4Z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Ongoing Support &amp; Maintenance</h3>
+        <p>SLA-backed monitoring, patching and evolution after launch, handled by engineers who already know your codebase.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section id="process" class="process" aria-labelledby="process-heading">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="eyebrow">How We Work</span>
+      <h2 id="process-heading">A six-stage build, run like a release pipeline.</h2>
+      <p>Every project moves through the same sequence — nothing skipped, nothing rushed — so you always know exactly what stage your product is in.</p>
+    </div>
+    <div class="process-track">
+      <div class="process-grid">
+        <div class="process-step" data-reveal="up">
+          <div class="process-index">01</div>
+          <h4>$ discovery</h4>
+          <p>We map goals, constraints and success metrics before proposing a single line of architecture.</p>
+        </div>
+        <div class="process-step" data-reveal="up">
+          <div class="process-index">02</div>
+          <h4>$ architecture</h4>
+          <p>System design, data models and stack decisions are documented and reviewed with you upfront.</p>
+        </div>
+        <div class="process-step" data-reveal="up">
+          <div class="process-index">03</div>
+          <h4>$ build</h4>
+          <p>Development in short, demoable cycles — you see working software every week, not at the end.</p>
+        </div>
+        <div class="process-step" data-reveal="up">
+          <div class="process-index">04</div>
+          <h4>$ test --strict</h4>
+          <p>Automated and manual QA against real scenarios, not just the happy path.</p>
+        </div>
+        <div class="process-step" data-reveal="up">
+          <div class="process-index">05</div>
+          <h4>$ deploy</h4>
+          <p>Controlled, monitored releases with rollback plans — launches that don't happen at 2 a.m. in a panic.</p>
+        </div>
+        <div class="process-step" data-reveal="up">
+          <div class="process-index">06</div>
+          <h4>$ support --watch</h4>
+          <p>The same engineers stay on to monitor, patch and extend the system as your needs grow.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIFFERENTIATORS ============ -->
+<section id="differentials" aria-labelledby="diff-heading">
+  <div class="container">
+    <div class="diff-layout">
+      <div data-reveal="left">
+        <span class="eyebrow">Why Alves techh.</span>
+        <h2 id="diff-heading" style="font-size:clamp(28px,3.4vw,40px); line-height:1.15; margin-bottom:16px;">Built differently, on purpose.</h2>
+        <p style="color:var(--text-2); font-size:16.5px;">Most software vendors optimize for the sale. We optimize for what happens twelve months after launch — because that's when bad decisions become expensive.</p>
+      </div>
+
+      <div class="diff-list">
+        <div class="diff-item" data-reveal="up">
+          <div class="diff-check"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.5" stroke="#5b8def" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="diff-text"><h4>Senior engineers only</h4><p>No junior hand-offs. The people who scope your project are the people who build it.</p></div>
+        </div>
+        <div class="diff-item" data-reveal="up">
+          <div class="diff-check"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.5" stroke="#5b8def" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="diff-text"><h4>Transparent communication</h4><p>Weekly demos and a shared roadmap — you never have to ask "where are we?"</p></div>
+        </div>
+        <div class="diff-item" data-reveal="up">
+          <div class="diff-check"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.5" stroke="#5b8def" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="diff-text"><h4>Security-first delivery</h4><p>Access control, data handling and dependency hygiene reviewed on every project, not just the flagship ones.</p></div>
+        </div>
+        <div class="diff-item" data-reveal="up">
+          <div class="diff-check"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.5" stroke="#5b8def" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="diff-text"><h4>Documentation-driven</h4><p>Every system leaves with docs good enough for a new engineer to onboard without calling us.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VALUES ============ -->
+<section id="values" aria-labelledby="values-heading">
+  <div class="container">
+    <div class="section-head center" data-reveal="up" style="margin-left:auto; margin-right:auto;">
+      <span class="eyebrow" style="justify-content:center; width:100%;">What We Stand For</span>
+      <h2 id="values-heading">The values behind every commit.</h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-card" data-reveal="up">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.6" fill="currentColor"/></svg>
+        <h4>Precision</h4>
+        <p>We measure twice and ship once. Ambiguity is resolved before it becomes a bug.</p>
+      </div>
+      <div class="value-card" data-reveal="up">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 7.9-8 9-4.5-1.1-8-4-8-9V7l8-4Z"/></svg>
+        <h4>Integrity</h4>
+        <p>We say what a project will cost and how long it will take — and we mean it.</p>
+      </div>
+      <div class="value-card" data-reveal="up">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19V3"/></svg>
+        <h4>Continuous Learning</h4>
+        <p>The stack changes fast; our engineers train as hard as the developers we teach.</p>
+      </div>
+      <div class="value-card" data-reveal="up">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-4.4-9.5-9C.7 8.5 3 4 7 4c2 0 3.7 1.1 5 3 1.3-1.9 3-3 5-3 4 0 6.3 4.5 4.5 8-2.5 4.6-9.5 9-9.5 9Z"/></svg>
+        <h4>Ownership</h4>
+        <p>If something we built breaks, it's our problem to fix — not yours to chase.</p>
+      </div>
+      <div class="value-card" data-reveal="up">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14.7 6.3a1 1 0 010 1.4L8.4 14 5 15l1-3.4 6.3-6.3a1 1 0 011.4 0l1 1Z"/><path d="M4 20h16"/></svg>
+        <h4>Craftsmanship</h4>
+        <p>Readable code and clean interfaces aren't extras — they're the deliverable.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECHNOLOGIES ============ -->
+<section id="technologies" class="tech" aria-labelledby="tech-heading">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="eyebrow">Our Stack</span>
+      <h2 id="tech-heading">Technology chosen for stability, not trend.</h2>
+      <p>We work across modern, battle-tested tools — and pick the smallest set of technologies that gets your product to production safely.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><polyline points="8 6 3 12 8 18"/><polyline points="16 6 21 12 16 18"/></svg><span>TypeScript</span></div>
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(0 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/></svg><span>Python</span></div>
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="M12 3v18M4 7.5l8 4.5 8-4.5"/></svg><span>React</span></div>
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><path d="M12 2v6M12 16v6M4.9 4.9l4.2 4.2M14.9 14.9l4.2 4.2M2 12h6M16 12h6M4.9 19.1l4.2-4.2M14.9 9.1l4.2-4.2"/></svg><span>Node.js</span></div>
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg><span>Docker</span></div>
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><path d="M4 16.5A3.5 3.5 0 017.5 13a4.5 4.5 0 018.7-1.6A3.5 3.5 0 0119.5 18H6a2 2 0 01-2-1.5Z"/></svg><span>AWS</span></div>
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg><span>PostgreSQL</span></div>
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg><span>Git</span></div>
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v16"/></svg><span>GraphQL</span></div>
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11Z"/></svg><span>Kubernetes</span></div>
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.3"/><rect x="13" y="4" width="7" height="7" rx="1.3"/><rect x="4" y="13" width="7" height="7" rx="1.3"/><rect x="13" y="13" width="7" height="7" rx="1.3"/></svg><span>Redis</span></div>
+      <div class="tech-badge" data-reveal="up"><svg viewBox="0 0 24 24" fill="none" stroke="#5b8def" stroke-width="1.6" aria-hidden="true"><path d="M4 4h16v4H4zM4 10h10v4H4zM4 16h13v4H4z"/></svg><span>CI / CD</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section id="testimonials" aria-labelledby="testi-heading">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="eyebrow">Client Results</span>
+      <h2 id="testi-heading">What partners say after working with us.</h2>
+    </div>
+    <div class="testi-grid">
+
+      <div class="testi-card" data-reveal="up">
+        <svg class="testi-quote-mark" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true"><path d="M0 24V14.4C0 6.4 4.8 1.1 12.8 0l1.3 3.8C8.6 5.3 6.6 8.4 6.4 12H14v12H0Zm17.2 0V14.4C17.2 6.4 22 1.1 30 0l1.3 3.8c-5.5 1.5-7.5 4.6-7.7 8.2h7.6v12H17.2Z"/></svg>
+        <p class="quote">Alves techh. rebuilt our internal logistics platform in twelve weeks and it hasn't gone down once since. The documentation alone saved our team months.</p>
+        <div class="testi-person">
+          <div class="testi-avatar">RM</div>
+          <div><h5>Renata Moura</h5><span>COO, Nortline Logística</span></div>
+        </div>
+      </div>
+
+      <div class="testi-card" data-reveal="up">
+        <svg class="testi-quote-mark" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true"><path d="M0 24V14.4C0 6.4 4.8 1.1 12.8 0l1.3 3.8C8.6 5.3 6.6 8.4 6.4 12H14v12H0Zm17.2 0V14.4C17.2 6.4 22 1.1 30 0l1.3 3.8c-5.5 1.5-7.5 4.6-7.7 8.2h7.6v12H17.2Z"/></svg>
+        <p class="quote">I went through their mentorship program with almost no coding background and landed my first backend role five months later. The feedback was blunt and exactly what I needed.</p>
+        <div class="testi-person">
+          <div class="testi-avatar">DC</div>
+          <div><h5>Diego Carvalho</h5><span>Junior Backend Developer</span></div>
+        </div>
+      </div>
+
+      <div class="testi-card" data-reveal="up">
+        <svg class="testi-quote-mark" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true"><path d="M0 24V14.4C0 6.4 4.8 1.1 12.8 0l1.3 3.8C8.6 5.3 6.6 8.4 6.4 12H14v12H0Zm17.2 0V14.4C17.2 6.4 22 1.1 30 0l1.3 3.8c-5.5 1.5-7.5 4.6-7.7 8.2h7.6v12H17.2Z"/></svg>
+        <p class="quote">The automation they built cut our monthly reconciliation process from four days to about ninety minutes. It just runs now — nobody thinks about it anymore.</p>
+        <div class="testi-person">
+          <div class="testi-avatar">FS</div>
+          <div><h5>Felipe Santoro</h5><span>Finance Director, Grão Capital</span></div>
+        </div>
+      </div>
+
+      <div class="testi-card" data-reveal="up">
+        <svg class="testi-quote-mark" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true"><path d="M0 24V14.4C0 6.4 4.8 1.1 12.8 0l1.3 3.8C8.6 5.3 6.6 8.4 6.4 12H14v12H0Zm17.2 0V14.4C17.2 6.4 22 1.1 30 0l1.3 3.8c-5.5 1.5-7.5 4.6-7.7 8.2h7.6v12H17.2Z"/></svg>
+        <p class="quote">We brought them in to review our architecture before a Series A raise. Their report changed two decisions our own CTO had been avoiding for a year.</p>
+        <div class="testi-person">
+          <div class="testi-avatar">LA</div>
+          <div><h5>Luiza Andrade</h5><span>Founder, Pila Health</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" aria-labelledby="faq-heading">
+  <div class="container">
+    <div class="section-head center" data-reveal="up">
+      <span class="eyebrow" style="justify-content:center; width:100%;">Questions</span>
+      <h2 id="faq-heading">Frequently asked questions</h2>
+    </div>
+    <div class="faq-wrap" data-reveal="up">
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          What services does Alves techh. provide?
+          <span class="plus"></span>
+        </button>
+        <div class="faq-a"><p>We provide custom software development, process automation, systems architecture consulting, product engineering, ongoing support, and technical mentorship and training for individuals and teams.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Do you work with startups or only established companies?
+          <span class="plus"></span>
+        </button>
+        <div class="faq-a"><p>Both. We work with early-stage startups building their first product and with established companies automating or modernizing systems already in production. The process adapts; the standard doesn't.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Can I learn programming with Alves techh. even as a beginner?
+          <span class="plus"></span>
+        </button>
+        <div class="faq-a"><p>Yes. Our mentorship tracks are designed for people starting from zero as well as working developers who want to level up, with real projects instead of isolated exercises.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          How long does a typical project take?
+          <span class="plus"></span>
+        </button>
+        <div class="faq-a"><p>Most focused builds take between six and sixteen weeks depending on scope. During discovery we give you a concrete timeline before any contract is signed — not a range that grows later.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          Do you offer ongoing support after launch?
+          <span class="plus"></span>
+        </button>
+        <div class="faq-a"><p>Yes. Every project can move into an ongoing support plan with monitoring, patching and feature evolution handled by the same engineers who built the system.</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section id="contact" aria-labelledby="cta-heading" style="padding-top:0;">
+  <div class="cta-final" data-reveal="up">
+    <div class="cta-final-grid" aria-hidden="true"></div>
+    <span class="eyebrow" style="justify-content:center; width:100%;">Let's Build</span>
+    <h2 id="cta-heading">Ready to build something that lasts?</h2>
+    <p>Tell us what you're trying to build or automate. We'll reply with real next steps, not a sales script.</p>
+    <div class="actions">
+      <a href="contact.html" class="btn btn-primary">
+        Talk to Our Team
+        <svg class="btn-arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4M11 3V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#services" class="btn btn-ghost">View Our Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand" data-reveal="up">
+        <span class="footer-logo-box">
+          <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#2563eb"/>
+            <path d="M9 22 L16 10 L23 22 M12 17.5 H20" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          ALVES TECHH.
+        </span>
+        <p>Software engineering, automation and developer education — built by a senior team that stays accountable after launch.</p>
+      </div>
+
+      <div class="footer-col" data-reveal="up">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-use.html">Terms of Use</a></li>
+          <li><a href="refund-policy.html">Refund Policy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col" data-reveal="up">
+        <h5>Company Information</h5>
+        <div class="footer-info-list">
+          <div><span class="label">Legal Name</span><span class="value">Alves techh. Ltda.</span></div>
+          <div><span class="label">Tax ID (CNPJ)</span><span class="value">68.010.824/0001-86</span></div>
+          <div><span class="label">Website</span><span class="value">alvestechh.online</span></div>
+          <div><span class="label">Country</span><span class="value muted">Brazil</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Alves techh. Ltda. — CNPJ 68.010.824/0001-86 — Brazil. All rights reserved.</span>
+      <div class="footer-bottom-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 16 16" fill="none" stroke="#f2f3f5" stroke-width="1.6" aria-hidden="true"><path d="M8 12.5V3.5M3.5 8L8 3.5 12.5 8"/></svg>
+</button>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
